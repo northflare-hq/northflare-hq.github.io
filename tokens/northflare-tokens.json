@@ -1,0 +1,70 @@
+{
+  "brand": {
+    "name": "Northflare",
+    "wordmark": "NORTHFLARE",
+    "monogram": "N-Étincelle",
+    "products": [
+      ">AIx Studio",
+      "LoreKeeper"
+    ]
+  },
+  "colors": {
+    "palette": [
+      { "name": "Deep Midnight Navy", "token": "nf-midnight-navy", "hex": "#0F172A", "role": "Fond sombre principal" },
+      { "name": "Pure White", "token": "nf-pure-white", "hex": "#FFFFFF", "role": "Contraste principal / Fond clair" },
+      { "name": "Mint Emerald", "token": "nf-mint-emerald", "hex": "#3DDC97", "role": "Base intérieure du dégradé étincelle" },
+      { "name": "Glacier Cyan", "token": "nf-glacier-cyan", "hex": "#2CC8C8", "role": "Accent lumineux froid" },
+      { "name": "Electric Blue", "token": "nf-electric-blue", "hex": "#3D86F0", "role": "Accent technique (>AIx Studio)" },
+      { "name": "Nebula Violet", "token": "nf-nebula-violet", "hex": "#8E5AE8", "role": "Accent créatif (LoreKeeper)" },
+      { "name": "Prismatic Purple", "token": "nf-prismatic-purple", "hex": "#A33EE6", "role": "Accent secondaire (LoreKeeper)" },
+      { "name": "Plasma Magenta", "token": "nf-plasma-magenta", "hex": "#FF2D95", "role": "Accent d'emphase ponctuel" },
+      { "name": "Solar Coral", "token": "nf-solar-coral", "hex": "#FF5E62", "role": "Accent alerte / énergie chaude" },
+      { "name": "Solar Amber", "token": "nf-solar-amber", "hex": "#FF9A3C", "role": "Pointe extérieure du dégradé étincelle" }
+    ],
+    "gradients": {
+      "flare": {
+        "css": "linear-gradient(225deg, #FF9A3C 0%, #FF5E62 18%, #FF2D95 34%, #8E5AE8 50%, #2CC8C8 64%, #3DDC97 76%, #FFFFFF 94%, #FFFFFF 100%)",
+        "cssLight": "linear-gradient(225deg, #FF9A3C 0%, #FF5E62 18%, #FF2D95 34%, #8E5AE8 50%, #2CC8C8 64%, #3DDC97 76%, #0F172A 94%, #0F172A 100%)",
+        "from": "#FF9A3C",
+        "via": ["#FF5E62", "#FF2D95", "#8E5AE8", "#2CC8C8", "#3DDC97"],
+        "to": "#FFFFFF (sombre) / #0F172A (clair)",
+        "direction": "Pointe supérieure droite vers la base du N"
+      },
+      "aixStudio": {
+        "css": "linear-gradient(135deg, #3D86F0 0%, #2CC8C8 50%, #3DDC97 100%)"
+      },
+      "loreKeeper": {
+        "css": "linear-gradient(135deg, #8E5AE8 0%, #A33EE6 55%, #FF9A3C 100%)"
+      }
+    }
+  },
+  "typography": {
+    "primary": "Montserrat",
+    "mono": "JetBrains Mono",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    },
+    "tracking": {
+      "wordmark": "0.18em",
+      "overline": "0.16em",
+      "heading": "-0.02em"
+    }
+  },
+  "products": {
+    "aixStudio": {
+      "name": ">AIx Studio",
+      "motif": ">",
+      "accents": ["#3D86F0", "#2CC8C8", "#3DDC97"],
+      "background": "#0F172A"
+    },
+    "loreKeeper": {
+      "name": "LoreKeeper",
+      "accents": ["#8E5AE8", "#A33EE6", "#FF9A3C"],
+      "background": "#0F172A"
+    }
+  }
+}

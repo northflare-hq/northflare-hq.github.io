@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northflare — Identité Visuelle &amp; Brand Book</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='444' y1='84' x2='112' y2='416'%3E%3Cstop offset='0%25' stop-color='%23FF9A3C'/%3E%3Cstop offset='18%25' stop-color='%23FF5E62'/%3E%3Cstop offset='34%25' stop-color='%23FF2D95'/%3E%3Cstop offset='50%25' stop-color='%238E5AE8'/%3E%3Cstop offset='64%25' stop-color='%232CC8C8'/%3E%3Cstop offset='76%25' stop-color='%233DDC97'/%3E%3Cstop offset='94%25' stop-color='%23FFFFFF'/%3E%3Cstop offset='100%25' stop-color='%23FFFFFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cg transform='translate(32 32) scale(0.105) translate(-266 -254)'%3E%3Cpath d='M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z' fill='%23FFFFFF'/%3E%3Cpath d='M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z' fill='%23FFFFFF'/%3E%3Cpath d='M 104 424 L 152 328 L 444 84 Z' fill='url(%23g)'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       Northflare Design Tokens (inlined for standalone viewing)
+       ========================================================================== */
+    :root {
+      --nf-midnight-navy: #0F172A;
+      --nf-pure-white: #FFFFFF;
+      --nf-mint-emerald: #3DDC97;
+      --nf-glacier-cyan: #2CC8C8;
+      --nf-electric-blue: #3D86F0;
+      --nf-nebula-violet: #8E5AE8;
+      --nf-prismatic-purple: #A33EE6;
+      --nf-plasma-magenta: #FF2D95;
+      --nf-solar-coral: #FF5E62;
+      --nf-solar-amber: #FF9A3C;
+
+      --nf-gradient-flare: linear-gradient(225deg, #FF9A3C 0%, #FF5E62 18%, #FF2D95 34%, #8E5AE8 50%, #2CC8C8 64%, #3DDC97 76%, #FFFFFF 94%, #FFFFFF 100%);
+      --nf-gradient-flare-light: linear-gradient(225deg, #FF9A3C 0%, #FF5E62 18%, #FF2D95 34%, #8E5AE8 50%, #2CC8C8 64%, #3DDC97 76%, #0F172A 94%, #0F172A 100%);
+      --nf-gradient-flare-horizontal: linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 6%, #3DDC97 24%, #2CC8C8 36%, #8E5AE8 50%, #FF2D95 66%, #FF5E62 82%, #FF9A3C 100%);
+      --nf-gradient-aix: linear-gradient(135deg, #3D86F0 0%, #2CC8C8 50%, #3DDC97 100%);
+      --nf-gradient-lorekeeper: linear-gradient(135deg, #8E5AE8 0%, #A33EE6 55%, #FF9A3C 100%);
+
+      --nf-bg-primary: #0F172A;
+      --nf-bg-elevated: #162036;
+      --nf-bg-surface: #1B2742;
+      --nf-bg-light: #FFFFFF;
+      --nf-bg-light-subtle: #F8FAFC;
+
+      --nf-text-primary: #FFFFFF;
+      --nf-text-secondary: rgba(255, 255, 255, 0.76);
+      --nf-text-muted: rgba(255, 255, 255, 0.52);
+      --nf-text-on-light: #0F172A;
+      --nf-text-on-light-secondary: rgba(15, 23, 42, 0.72);
+
+      --nf-border-subtle: rgba(255, 255, 255, 0.10);
+      --nf-border-strong: rgba(255, 255, 255, 0.22);
+      --nf-border-grid: rgba(255, 255, 255, 0.05);
+      --nf-border-on-light: rgba(15, 23, 42, 0.12);
+
+      --nf-aix-primary: #3D86F0;
+      --nf-aix-secondary: #2CC8C8;
+      --nf-aix-highlight: #3DDC97;
+
+      --nf-lorekeeper-primary: #8E5AE8;
+      --nf-lorekeeper-secondary: #A33EE6;
+      --nf-lorekeeper-highlight: #FF9A3C;
+
+      --nf-font-sans: 'Montserrat', 'Avenir Next', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+      --nf-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      --nf-text-xs: 0.75rem;
+      --nf-text-sm: 0.875rem;
+      --nf-text-base: 1rem;
+      --nf-text-lg: 1.125rem;
+      --nf-text-xl: 1.25rem;
+      --nf-text-2xl: 1.5rem;
+      --nf-text-3xl: 2rem;
+      --nf-text-4xl: 2.75rem;
+      --nf-text-5xl: 3.5rem;
+
+      --nf-tracking-tight: -0.02em;
+      --nf-tracking-normal: 0em;
+      --nf-tracking-wide: 0.08em;
+      --nf-tracking-widest: 0.18em;
+
+      --nf-radius-sm: 6px;
+      --nf-radius-md: 12px;
+      --nf-radius-lg: 16px;
+      --nf-radius-xl: 24px;
+      --nf-radius-full: 9999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--nf-bg-primary);
+      color: var(--nf-text-primary);
+      font-family: var(--nf-font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      line-height: 1.6;
+      background-color: var(--nf-bg-primary);
+      color: var(--nf-text-primary);
+      background-image:
+        linear-gradient(to right, var(--nf-border-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--nf-border-grid) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    /* Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(15, 23, 42, 0.88);
+      border-bottom: 1px solid var(--nf-border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .topbar-brand svg {
+      width: 28px;
+      height: 28px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .topbar-wordmark {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: var(--nf-tracking-widest);
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: var(--nf-text-xs);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--nf-text-secondary);
+    }
+
+    .topbar-nav a:hover {
+      color: var(--nf-pure-white);
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 5rem 0;
+      border-bottom: 1px solid var(--nf-border-subtle);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: var(--nf-text-xs);
+      font-weight: 600;
+      letter-spacing: var(--nf-tracking-widest);
+      text-transform: uppercase;
+      color: var(--nf-mint-emerald);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: var(--nf-tracking-tight);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-lead {
+      max-width: 660px;
+      color: var(--nf-text-secondary);
+      font-size: var(--nf-text-base);
+      margin-bottom: 2.5rem;
+    }
+
+    code {
+      font-family: var(--nf-font-mono);
+      font-size: 0.9em;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 6.5rem 0 5.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-mark {
+      width: 156px;
+      height: 156px;
+      margin: 0 auto 2rem;
+      display: block;
+    }
+
+    .hero-wordmark {
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-indent: 0.22em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-subtitle {
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+      color: var(--nf-text-secondary);
+      font-size: var(--nf-text-lg);
+      font-weight: 400;
+    }
+
+    .hero-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: var(--nf-radius-full);
+      border: 1px solid var(--nf-border-strong);
+      background: rgba(22, 32, 54, 0.78);
+      font-size: var(--nf-text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--nf-text-primary);
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    /* Logo Grid */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .logo-card {
+      border-radius: var(--nf-radius-lg);
+      border: 1px solid var(--nf-border-subtle);
+      background: var(--nf-bg-elevated);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-preview {
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .logo-preview--dark {
+      background: var(--nf-midnight-navy);
+    }
+
+    .logo-preview--light {
+      background: var(--nf-pure-white);
+    }
+
+    .logo-preview svg {
+      width: 100%;
+      height: 120px;
+      display: block;
+    }
+
+    .logo-preview--wide svg {
+      width: 100%;
+      height: auto;
+      max-height: 90px;
+    }
+
+    .logo-meta {
+      padding: 1.15rem 1.25rem;
+      border-top: 1px solid var(--nf-border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo-name {
+      font-size: var(--nf-text-sm);
+      font-weight: 600;
+    }
+
+    .logo-desc {
+      font-size: var(--nf-text-xs);
+      color: var(--nf-text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .btn-download {
+      flex-shrink: 0;
+      padding: 0.45rem 0.85rem;
+      border-radius: var(--nf-radius-sm);
+      border: 1px solid var(--nf-border-strong);
+      background: transparent;
+      color: var(--nf-text-primary);
+      cursor: pointer;
+      font-size: var(--nf-text-xs);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .btn-download:hover {
+      border-color: var(--nf-mint-emerald);
+      background: rgba(61, 220, 151, 0.12);
+    }
+
+    /* Palette */
+    .gradient-banner {
+      border-radius: var(--nf-radius-lg);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      background: var(--nf-bg-elevated);
+      border: 1px solid var(--nf-border-subtle);
+    }
+
+    .gradient-bar {
+      height: 56px;
+      border-radius: var(--nf-radius-md);
+      background: var(--nf-gradient-flare);
+      margin-top: 1rem;
+    }
+
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .swatch-card {
+      border-radius: var(--nf-radius-md);
+      border: 1px solid var(--nf-border-subtle);
+      background: var(--nf-bg-elevated);
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .swatch-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--nf-border-strong);
+    }
+
+    .swatch-color {
+      height: 88px;
+      border-bottom: 1px solid var(--nf-border-subtle);
+    }
+
+    .swatch-info {
+      padding: 0.9rem 1rem;
+    }
+
+    .swatch-hex {
+      font-family: var(--nf-font-mono);
+      font-size: var(--nf-text-sm);
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .swatch-name {
+      font-size: var(--nf-text-xs);
+      color: var(--nf-text-secondary);
+      margin-top: 0.25rem;
+      font-weight: 600;
+    }
+
+    .swatch-role {
+      font-size: 0.7rem;
+      color: var(--nf-text-muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Typography */
+    .type-stack {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .type-row {
+      padding: 1.5rem;
+      border-radius: var(--nf-radius-md);
+      border: 1px solid var(--nf-border-subtle);
+      background: var(--nf-bg-elevated);
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      align-items: baseline;
+      gap: 1.5rem;
+    }
+
+    .type-label {
+      font-family: var(--nf-font-mono);
+      font-size: var(--nf-text-xs);
+      color: var(--nf-text-muted);
+    }
+
+    .type-sample-wordmark {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+    }
+
+    .type-sample-display {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .type-sample-overline {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--nf-glacier-cyan);
+    }
+
+    .type-sample-body {
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--nf-text-secondary);
+    }
+
+    /* Ecosystem Applications */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .app-card {
+      border-radius: var(--nf-radius-xl);
+      border: 1px solid var(--nf-border-subtle);
+      background: var(--nf-bg-elevated);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .app-accent-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .app-accent-line--aix {
+      background: var(--nf-gradient-aix);
+    }
+
+    .app-accent-line--lore {
+      background: var(--nf-gradient-lorekeeper);
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .app-title {
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .app-title-prefix {
+      font-family: var(--nf-font-mono);
+      color: var(--nf-glacier-cyan);
+      margin-right: 0.15rem;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: var(--nf-radius-full);
+      border: 1px solid var(--nf-border-subtle);
+      background: rgba(15, 23, 42, 0.75);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--nf-text-secondary);
+    }
+
+    .app-badge svg {
+      width: 14px;
+      height: 14px;
+      display: block;
+    }
+
+    .app-desc {
+      color: var(--nf-text-secondary);
+      font-size: var(--nf-text-sm);
+    }
+
+    .app-swatches {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .app-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.65rem;
+      border-radius: var(--nf-radius-sm);
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--nf-border-subtle);
+      font-family: var(--nf-font-mono);
+      font-size: 0.72rem;
+    }
+
+    .app-chip-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+    }
+
+    /* Do & Don't */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .rule-box {
+      border-radius: var(--nf-radius-lg);
+      padding: 1.75rem;
+      background: var(--nf-bg-elevated);
+      border: 1px solid var(--nf-border-subtle);
+    }
+
+    .rule-box h3 {
+      font-size: var(--nf-text-sm);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .rule-box--do h3 {
+      color: var(--nf-mint-emerald);
+    }
+
+    .rule-box--dont h3 {
+      color: var(--nf-solar-coral);
+    }
+
+    .rule-box ul {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+      color: var(--nf-text-secondary);
+      font-size: var(--nf-text-sm);
+    }
+
+    .rule-box li {
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .rule-box--do li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--nf-mint-emerald);
+      font-weight: 700;
+    }
+
+    .rule-box--dont li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: var(--nf-solar-coral);
+      font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+      padding: 3rem 0;
+      border-top: 1px solid var(--nf-border-subtle);
+      color: var(--nf-text-muted);
+      font-size: var(--nf-text-xs);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      padding: 0.7rem 1.1rem;
+      border-radius: var(--nf-radius-md);
+      background: var(--nf-bg-surface);
+      border: 1px solid var(--nf-mint-emerald);
+      color: var(--nf-pure-white);
+      font-family: var(--nf-font-mono);
+      font-size: var(--nf-text-xs);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 100;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      .topbar-nav {
+        display: none;
+      }
+      .type-row {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="topbar-brand">
+        <svg viewBox="0 0 512 512" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nf-flare-nav" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+              <stop offset="0%" stop-color="#FF9A3C"/>
+              <stop offset="18%" stop-color="#FF5E62"/>
+              <stop offset="34%" stop-color="#FF2D95"/>
+              <stop offset="50%" stop-color="#8E5AE8"/>
+              <stop offset="64%" stop-color="#2CC8C8"/>
+              <stop offset="76%" stop-color="#3DDC97"/>
+              <stop offset="94%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#FFFFFF"/>
+            </linearGradient>
+          </defs>
+          <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+          <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+          <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-nav)"/>
+        </svg>
+        <span class="topbar-wordmark">NORTHFLARE</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Navigation principale">
+        <a href="#logos">Logos</a>
+        <a href="#palette">Couleurs</a>
+        <a href="#typographie">Typographie</a>
+        <a href="#ecosysteme">Applications</a>
+        <a href="#regles">Règles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <svg class="hero-mark" viewBox="0 0 512 512" fill="none" role="img" aria-label="Logo Northflare N-Étincelle">
+        <defs>
+          <linearGradient id="nf-flare-hero" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+            <stop offset="0%" stop-color="#FF9A3C"/>
+            <stop offset="18%" stop-color="#FF5E62"/>
+            <stop offset="34%" stop-color="#FF2D95"/>
+            <stop offset="50%" stop-color="#8E5AE8"/>
+            <stop offset="64%" stop-color="#2CC8C8"/>
+            <stop offset="76%" stop-color="#3DDC97"/>
+            <stop offset="94%" stop-color="#FFFFFF"/>
+            <stop offset="100%" stop-color="#FFFFFF"/>
+          </linearGradient>
+        </defs>
+        <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+        <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+        <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-hero)"/>
+      </svg>
+      <h1 class="hero-wordmark">NORTHFLARE</h1>
+      <p class="hero-subtitle">
+        Identité visuelle minimaliste, géométrique et à fort contraste. Conçue pour des interfaces sombres (#0F172A), des déclinaisons monochromes nettes et l'écosystème d'applications Northflare.
+      </p>
+      <div class="hero-pills">
+        <span class="pill">
+          <span class="pill-dot" style="background: linear-gradient(135deg, #FF9A3C, #FF2D95, #8E5AE8, #3DDC97);"></span>
+          Dégradé signature #FF9A3C → #FF2D95 → #8E5AE8 → #3DDC97
+        </span>
+        <span class="pill">
+          <span class="pill-dot" style="background: #3D86F0;"></span>
+          &gt;AIx Studio
+        </span>
+        <span class="pill">
+          <span class="pill-dot" style="background: #8E5AE8;"></span>
+          LoreKeeper
+        </span>
+      </div>
+    </section>
+
+    <!-- Logos -->
+    <section id="logos">
+      <span class="section-kicker">01 — Monogramme &amp; Lockups</span>
+      <h2 class="section-title">Le Monogramme « N-Étincelle »</h2>
+      <p class="section-lead">
+        Deux ailes géométriques symétriques traversées par une étincelle diagonale dont le dégradé part de la pointe en Ambre Solaire (<code>#FF9A3C</code>) vers l'intérieur en Émeraude Menthe (<code>#3DDC97</code>).
+      </p>
+
+      <div class="logo-grid">
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--dark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Symbole Northflare sur fond sombre">
+              <defs>
+                <linearGradient id="nf-flare-card-dark" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#FFFFFF"/>
+                  <stop offset="100%" stop-color="#FFFFFF"/>
+                </linearGradient>
+              </defs>
+              <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+              <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+              <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-dark)"/>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Symbole Principal</div>
+              <div class="logo-desc">Fond sombre · Ailes #FFFFFF + Étincelle</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-symbol.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--light">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Symbole Northflare sur fond clair">
+              <defs>
+                <linearGradient id="nf-flare-card-light" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#0F172A"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </linearGradient>
+              </defs>
+              <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#0F172A"/>
+              <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#0F172A"/>
+              <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-light)"/>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Symbole Fond Clair</div>
+              <div class="logo-desc">Fond clair · Ailes #0F172A + Étincelle</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-symbol-light.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--dark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Icône d'application Northflare">
+              <defs>
+                <linearGradient id="nf-flare-card-icon" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#FFFFFF"/>
+                  <stop offset="100%" stop-color="#FFFFFF"/>
+                </linearGradient>
+              </defs>
+              <rect x="8" y="8" width="496" height="496" rx="112" fill="#0F172A" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+              <g transform="translate(256 256) scale(0.76) translate(-266 -254)">
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-icon)"/>
+              </g>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Icône d'Application</div>
+              <div class="logo-desc">512×512 · Conteneur arrondi #0F172A</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-icon.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--dark logo-preview--wide">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" fill="none" role="img" aria-label="Lockup horizontal Northflare sombre">
+              <defs>
+                <linearGradient id="nf-flare-card-hdark" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#FFFFFF"/>
+                  <stop offset="100%" stop-color="#FFFFFF"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(40 24) scale(0.38) translate(-104 -84)">
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-hdark)"/>
+              </g>
+              <text x="216" y="132" fill="#FFFFFF" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="12">NORTHFLARE</text>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Lockup Horizontal (Sombre)</div>
+              <div class="logo-desc">Navigation, en-têtes web</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-lockup-horizontal.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--light logo-preview--wide">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" fill="none" role="img" aria-label="Lockup horizontal Northflare clair">
+              <defs>
+                <linearGradient id="nf-flare-card-hlight" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#0F172A"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(40 24) scale(0.38) translate(-104 -84)">
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#0F172A"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#0F172A"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-hlight)"/>
+              </g>
+              <text x="216" y="132" fill="#0F172A" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="12">NORTHFLARE</text>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Lockup Horizontal (Clair)</div>
+              <div class="logo-desc">Documents &amp; impressions claires</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-lockup-horizontal-light.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--dark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 560" fill="none" role="img" aria-label="Lockup vertical Northflare">
+              <defs>
+                <linearGradient id="nf-flare-card-stacked" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                  <stop offset="0%" stop-color="#FF9A3C"/>
+                  <stop offset="18%" stop-color="#FF5E62"/>
+                  <stop offset="34%" stop-color="#FF2D95"/>
+                  <stop offset="50%" stop-color="#8E5AE8"/>
+                  <stop offset="64%" stop-color="#2CC8C8"/>
+                  <stop offset="76%" stop-color="#3DDC97"/>
+                  <stop offset="94%" stop-color="#FFFFFF"/>
+                  <stop offset="100%" stop-color="#FFFFFF"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(256 215) scale(0.82) translate(-266 -254)">
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-card-stacked)"/>
+              </g>
+              <text x="256" y="476" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="10">NORTHFLARE</text>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Lockup Empilé</div>
+              <div class="logo-desc">Écrans d'accueil &amp; couvertures</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-lockup-stacked.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--dark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Symbole monochrome blanc">
+              <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+              <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+              <path d="M 104 424 L 152 328 L 444 84 Z" fill="#FFFFFF"/>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Monochrome Blanc</div>
+              <div class="logo-desc">Filigrane &amp; impression 1 couleur</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-symbol-mono-white.svg">SVG</button>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-preview logo-preview--light">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Symbole monochrome sombre">
+              <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#0F172A"/>
+              <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#0F172A"/>
+              <path d="M 104 424 L 152 328 L 444 84 Z" fill="#0F172A"/>
+            </svg>
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="logo-name">Monochrome Sombre</div>
+              <div class="logo-desc">Documents &amp; gravure #0F172A</div>
+            </div>
+            <button type="button" class="btn-download" data-filename="northflare-symbol-mono-dark.svg">SVG</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Palette -->
+    <section id="palette">
+      <span class="section-kicker">02 — Système Chromatique</span>
+      <h2 class="section-title">Palette Officielle &amp; Dégradé Signature</h2>
+      <p class="section-lead">
+        Cliquez sur n'importe quelle nuance pour copier son code hexadécimal. Les accents lumineux s'utilisent avec parcimonie sur le fond bleu nuit profond <code>#0F172A</code>.
+      </p>
+
+      <div class="gradient-banner">
+        <div>
+          <div class="logo-name">Dégradé de l'Étincelle — Pointe vers Intérieur</div>
+          <div class="logo-desc"><code>linear-gradient(225deg, #FF9A3C 0%, #FF5E62 18%, #FF2D95 34%, #8E5AE8 50%, #2CC8C8 64%, #3DDC97 76%, #FFFFFF 94%, #FFFFFF 100%)</code></div>
+          <div class="gradient-bar" aria-label="Dégradé Ambre Solaire vers Émeraude Menthe"></div>
+        </div>
+      </div>
+
+      <div class="swatch-grid" id="swatch-grid"></div>
+    </section>
+
+    <!-- Typography -->
+    <section id="typographie">
+      <span class="section-kicker">03 — Typographie</span>
+      <h2 class="section-title">Montserrat Géométrique</h2>
+      <p class="section-lead">
+        Typographie sans-serif géométrique à fort impact visuel, associée à JetBrains Mono uniquement pour les préfixes techniques.
+      </p>
+
+      <div class="type-stack">
+        <div class="type-row">
+          <div class="type-label">Wordmark · Bold 700 · +0.18em</div>
+          <div class="type-sample-wordmark">NORTHFLARE</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">Display · ExtraBold 800 · -0.02em</div>
+          <div class="type-sample-display">Construire des outils clairs et durables.</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">Surtitre · SemiBold 600 · +0.16em</div>
+          <div class="type-sample-overline">ÉCOSYSTÈME LOGICIEL · BY NORTHFLARE</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">Corps · Regular 400 · 16px</div>
+          <div class="type-sample-body">
+            Des interfaces sombres à haut contraste, des grilles nettes et une hiérarchie typographique lisible sur tous les écrans.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications -->
+    <section id="ecosysteme">
+      <span class="section-kicker">04 — Écosystème d'Applications</span>
+      <h2 class="section-title">Les Produits hébergés par Northflare</h2>
+      <p class="section-lead">
+        Chaque application s'appuie sur le socle Northflare (<code>#0F172A</code>, Montserrat) et exprime sa personnalité à travers une sous-palette dédiée de la charte officielle.
+      </p>
+
+      <div class="apps-grid">
+        <article class="app-card">
+          <div class="app-accent-line app-accent-line--aix"></div>
+          <div class="app-header">
+            <h3 class="app-title"><span class="app-title-prefix">&gt;</span>AIx Studio</h3>
+            <span class="app-badge">
+              <svg viewBox="0 0 512 512" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="nf-flare-badge-aix" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                    <stop offset="0%" stop-color="#FF9A3C"/>
+                    <stop offset="18%" stop-color="#FF5E62"/>
+                    <stop offset="34%" stop-color="#FF2D95"/>
+                    <stop offset="50%" stop-color="#8E5AE8"/>
+                    <stop offset="64%" stop-color="#2CC8C8"/>
+                    <stop offset="76%" stop-color="#3DDC97"/>
+                    <stop offset="94%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#FFFFFF"/>
+                  </linearGradient>
+                </defs>
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-badge-aix)"/>
+              </svg>
+              by Northflare
+            </span>
+          </div>
+          <p class="app-desc">
+            Atelier de création et d'expérimentation IA. Identité technique et précise portée par le chevron terminal <code>&gt;</code> et les nuances froides Bleu Électrique, Cyan Glacier et Émeraude Menthe.
+          </p>
+          <div class="app-swatches">
+            <span class="app-chip"><span class="app-chip-dot" style="background:#3D86F0"></span>#3D86F0</span>
+            <span class="app-chip"><span class="app-chip-dot" style="background:#2CC8C8"></span>#2CC8C8</span>
+            <span class="app-chip"><span class="app-chip-dot" style="background:#3DDC97"></span>#3DDC97</span>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-accent-line app-accent-line--lore"></div>
+          <div class="app-header">
+            <h3 class="app-title">LoreKeeper</h3>
+            <span class="app-badge">
+              <svg viewBox="0 0 512 512" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="nf-flare-badge-lore" gradientUnits="userSpaceOnUse" x1="444" y1="84" x2="112" y2="416">
+                    <stop offset="0%" stop-color="#FF9A3C"/>
+                    <stop offset="18%" stop-color="#FF5E62"/>
+                    <stop offset="34%" stop-color="#FF2D95"/>
+                    <stop offset="50%" stop-color="#8E5AE8"/>
+                    <stop offset="64%" stop-color="#2CC8C8"/>
+                    <stop offset="76%" stop-color="#3DDC97"/>
+                    <stop offset="94%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#FFFFFF"/>
+                  </linearGradient>
+                </defs>
+                <path d="M 104 104 L 232 232 L 197 261 L 152 216 L 152 376 L 104 424 Z" fill="#FFFFFF"/>
+                <path d="M 384 178 L 384 424 L 261 301 L 293 269 L 336 312 L 336 226 Z" fill="#FFFFFF"/>
+                <path d="M 104 424 L 152 328 L 444 84 Z" fill="url(#nf-flare-badge-lore)"/>
+              </svg>
+              by Northflare
+            </span>
+          </div>
+          <p class="app-desc">
+            Sanctuaire de savoir, d'univers narratifs et de documentation vivante. Identité créative et structurée portée par Violet Nébuleuse, Pourpre Prismatique et une touche d'Ambre Solaire.
+          </p>
+          <div class="app-swatches">
+            <span class="app-chip"><span class="app-chip-dot" style="background:#8E5AE8"></span>#8E5AE8</span>
+            <span class="app-chip"><span class="app-chip-dot" style="background:#A33EE6"></span>#A33EE6</span>
+            <span class="app-chip"><span class="app-chip-dot" style="background:#FF9A3C"></span>#FF9A3C</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Rules -->
+    <section id="regles">
+      <span class="section-kicker">05 — Bonnes Pratiques</span>
+      <h2 class="section-title">Règles d'Application</h2>
+      <p class="section-lead">
+        Principes directeurs garantissant la cohérence de Northflare et de ses applications sur l'ensemble des supports.
+      </p>
+
+      <div class="rules-grid">
+        <div class="rule-box rule-box--do">
+          <h3>À faire</h3>
+          <ul>
+            <li>Utiliser des formes géométriques franches, symétriques et épurées avec des angles nets.</li>
+            <li>Privilégier le fond bleu nuit profond <code>#0F172A</code> pour faire ressortir les éléments blancs à fort contraste.</li>
+            <li>Appliquer les accents lumineux avec parcimonie sur une pointe, un filet ou un indicateur clé.</li>
+            <li>Maintenir des grilles d'alignement propres, des marges généreuses et Montserrat en capitales espacées.</li>
+            <li>Garantir la lisibilité du monogramme en version monochrome noir/blanc comme en version accentuée.</li>
+          </ul>
+        </div>
+
+        <div class="rule-box rule-box--dont">
+          <h3>À éviter</h3>
+          <ul>
+            <li>Éviter les effets 3D réalistes, les textures chargées, les ombres portées épaisses ou les illustrations complexes.</li>
+            <li>Ne pas saturer la composition avec des couleurs criardes hors des 10 nuances officielles.</li>
+            <li>Ne jamais déformer les proportions du N-Étincelle ni inverser ou remplacer son dégradé sans raison.</li>
+            <li>Ne pas utiliser le dégradé signature en aplat pleine page derrière de longs blocs de texte.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>NORTHFLARE — Identité Visuelle &amp; Design System</span>
+      <span>&gt;AIx Studio · LoreKeeper</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const palette = [
+      { hex: "#0F172A", name: "Deep Midnight Navy", role: "Fond sombre principal" },
+      { hex: "#FFFFFF", name: "Pure White", role: "Contraste principal / Fond clair" },
+      { hex: "#3DDC97", name: "Mint Emerald", role: "Intérieur du dégradé étincelle" },
+      { hex: "#2CC8C8", name: "Glacier Cyan", role: "Accent lumineux froid" },
+      { hex: "#3D86F0", name: "Electric Blue", role: "Accent >AIx Studio" },
+      { hex: "#8E5AE8", name: "Nebula Violet", role: "Accent LoreKeeper" },
+      { hex: "#A33EE6", name: "Prismatic Purple", role: "Accent secondaire LoreKeeper" },
+      { hex: "#FF2D95", name: "Plasma Magenta", role: "Accent d'emphase ponctuel" },
+      { hex: "#FF5E62", name: "Solar Coral", role: "Alerte / énergie chaude" },
+      { hex: "#FF9A3C", name: "Solar Amber", role: "Pointe du dégradé étincelle" }
+    ];
+
+    const grid = document.getElementById("swatch-grid");
+    const toast = document.getElementById("toast");
+    let toastTimer;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 1800);
+    }
+
+    palette.forEach((item) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "swatch-card";
+      card.innerHTML = `
+        <div class="swatch-color" style="background:${item.hex}"></div>
+        <div class="swatch-info">
+          <div class="swatch-hex">
+            <span>${item.hex}</span>
+            <span style="font-size:0.65rem;color:var(--nf-text-muted)">COPIER</span>
+          </div>
+          <div class="swatch-name">${item.name}</div>
+          <div class="swatch-role">${item.role}</div>
+        </div>
+      `;
+      card.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(item.hex);
+          showToast(`Copié : ${item.hex}`);
+        } catch {
+          showToast(item.hex);
+        }
+      });
+      grid.appendChild(card);
+    });
+
+    document.querySelectorAll(".btn-download[data-filename]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".logo-card");
+        const svg = card && card.querySelector("svg");
+        if (!svg) return;
+        const serializer = new XMLSerializer();
+        const source = serializer.serializeToString(svg);
+        const blob = new Blob([source], { type: "image/svg+xml;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = btn.dataset.filename;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+        showToast(`Téléchargé : ${btn.dataset.filename}`);
+      });
+    });
+  </script>
+</body>
+</html>

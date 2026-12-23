@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northflare — Redirection</title>
+  <script>
+    (() => {
+      const path = (window.location.pathname || "").toLowerCase();
+      const segments = path.split("/").filter(Boolean);
+      const hash = window.location.hash || "";
+      if (segments.includes("en")) {
+        window.location.replace("/?lang=en" + hash);
+      } else if (segments.includes("fr")) {
+        window.location.replace("/?lang=fr" + hash);
+      } else {
+        window.location.replace("/" + hash);
+      }
+    })();
+  </script>
+</head>
+<body style="background:#0F172A;color:#FFFFFF;font-family:Montserrat,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;">
+  <div>
+    <h1 style="font-size:1.5rem;margin-bottom:0.75rem;">NORTHFLARE</h1>
+    <p style="opacity:0.75;margin-bottom:1.25rem;">Redirection en cours…</p>
+    <a href="/" style="color:#2CC8C8;font-weight:700;text-decoration:none;">Retour à l'accueil →</a>
+  </div>
+</body>
+</html>
